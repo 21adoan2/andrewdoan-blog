@@ -15,6 +15,8 @@ True or not, in times like these, I find it important to remind myself why I sta
 
 When I was a kid, I'd sit at a tiny table, armed with an overused pack of Crayola 64 (built-in sharpener, no less), and for hours, I'd draw. When paper wasn't enough, I filled the boring taupe walls of my parents' townhouse with a child's imagination before getting scolded. 
 
+![Me as a kid, drawing at a table next to my Crayola 64 pack](/images/babypic.png)
+
 For a 5th grade career fair, while other kids made posters on their future aspirations of being a "doctor" or "lawyer," I explained why I wanted to be an "inventor," complete with a lego spaceship. Whatever that means...
 
 It sounds silly, but looking back, I actually think these are the truest expressions of who I am, of what I want to do. 
